@@ -1,6 +1,6 @@
 # Andrei Constantin
 
-**Analytics, Decision Support & Applied AI Builder** · Greater Manchester, UK  
+**Applied AI, Product & Analytics Consultant** · Greater Manchester, UK  
 [LinkedIn](https://www.linkedin.com/in/andrei-mihail-constantin/)
 
 I bridge enterprise business problems and production-minded AI systems—combining **Product Ownership, FinOps & Lean process design** with hands-on **Python, SQL, TypeScript, and agentic AI** engineering.
